@@ -1,0 +1,17 @@
+name: Ghostyball
+short: Spooky, fast-paced and fun multi-player (only) volleyball game
+added: "2026-12-05"
+icon: fa-solid fa-volleyball
+download: https://voigt.itch.io/ghostyball
+categories:
+  - type/game
+  - genre/sports
+  - sport/volleyball
+  - programming-language/go
+desc: |
+  Requires 2 devices to play.
+
+  ## Controls
+
+  * Touchpad: move.
+  * N: jump.
