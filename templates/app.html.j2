@@ -17,10 +17,6 @@
         {{ app.name }}
       </h1>
       <img src="{{ app.splash }}" class="card-img-top splash" width="240" height="160"/>
-      <div>
-        <i class="fa-solid fa-fw fa-circle-info" title="short description"></i>
-        {{ app.short }}
-      </div>
       <ul class="list-unstyled col">
         <li>
           <i class="fa-solid fa-fw fa-user" title="author"></i>
@@ -50,9 +46,15 @@
         {% endfor %}
       </ul>
 
-      {% markdown %}
-        {{ app.desc }}
-      {% endmarkdown %}
+      <div>
+        <i class="fa-solid fa-fw fa-circle-info" title="short description"></i>
+        <b>{{ app.short }}</b>
+      </div>
+      {% if app.desc.strip() != app.short.strip() %}
+        {% markdown %}
+          {{ app.desc }}
+        {% endmarkdown %}
+      {% endif %}
 
       {# Buttons #}
       <a

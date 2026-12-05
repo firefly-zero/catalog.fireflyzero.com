@@ -187,6 +187,8 @@ def load_apps() -> list[App]:
             coauthor=coauthor,
             **app_raw,
         )
+        if not app.short.endswith(('.', '?', '!')):
+            app.short += '.'
         apps.append(app)
     apps.sort(key=lambda a: a.name.lower())
     apps.sort(key=lambda a: a.added, reverse=True)
