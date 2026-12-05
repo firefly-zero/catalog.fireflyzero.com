@@ -1,0 +1,19 @@
+name: Midnight Dungeon
+short: A short dungeon adventure
+added: "2026-12-05"
+icon: fa-solid fa-door-open
+download: https://github.com/firefly-zero/bitsy-games/releases/latest/download/bitsy.midnight.zip
+links:
+  original: https://pixelartm.itch.io/midnight-dungeon
+categories:
+  - type/game
+  - genre/adventure
+  - perspective/top-down
+  - pacing/meditative
+  - gameplay/graphic-adventure
+  - programming-language/bitsy
+desc: |
+  As I walked into the dungeon, a wave of fear rushed towards my mind.
+  I was locked there, maybe for the rest of my life. There is no way back for me now...
+
+  A [Bitsy](https://bitsy.org/)-powered game by [PixelArtM](https://mastodon.gamedev.place/@pixelartm).
