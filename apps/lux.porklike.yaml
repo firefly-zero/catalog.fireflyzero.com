@@ -1,0 +1,42 @@
+name: Porklike
+short: Tactical turn-based roguelike game
+added: "2026-12-21"
+icon: fa-solid fa-piggy-bank
+download: https://codeberg.org/firefly-zero/porklike/releases/download/latest/lux.porklike.zip
+links:
+  source code: https://codeberg.org/firefly-zero/porklike
+categories:
+  - type/game
+  - genre/strategy
+  - perspective/top-down
+  - pacing/turn-based
+  - gameplay/roguelike
+  - setting/fantasy
+  - accessibility/difficulty
+  - programming-language/go
+desc: |
+  Porklike is a classic, turn-based Roguelike with minimalist lo-fi aesthetic.
+  Enter the tower of Wurstlord. Can you make it to the top and steal his
+  legendary Kielbasa? 9 floors of dangerous traps and enemies await you.
+  Only if you move carefully and master your character's abilities will
+  you become the champion of Porklike.
+
+  ## Credits
+
+  The game is a manual rewrite of [Porklike][P] by [Krystian Majewski][K].
+  If you want to make a game like this, Krystian made a fantastic tutorial on his
+  [Lazy Devs YouTube channel][Y]. The original game was inspired by a tiny
+  adventure [Midnight Dungeon][M] by [PixelArtM][A].
+
+  The port was made by the Firefly Zero core team. We made multiple changes along the way,
+  from UI to revamped core mechanics and new items and enemies. We wanted to make
+  a game with more in-depth and complex interactions between items inspired by
+  the classic roguelike [NetHack][N]. We hope you'll have as much fun playing
+  Porklike as we had porting it.
+
+  [P]: https://krystman.itch.io/porklike
+  [K]: https://mastodon.social/@krystman
+  [Y]: https://youtube.com/playlist?list=PLea8cjCua_P3LL7J1Q9b6PJua0A-96uUS
+  [M]: https://pixelartm.itch.io/midnight-dungeon
+  [A]: https://mastodon.gamedev.place/@pixelartm
+  [N]: https://en.wikipedia.org/wiki/NetHack

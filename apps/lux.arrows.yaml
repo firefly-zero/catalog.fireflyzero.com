@@ -1,5 +1,5 @@
 name: Arrows Blues
-short: A little multiplayer platformer fighter about shooting your friends with arrows for fun
+short: Multiplayer platformer about shooting your friends with arrows for fun
 added: "2026-10-25"
 icon: fa-solid fa-bullseye
 download: https://codeberg.org/firefly-zero/arrows/releases/download/latest/lux.arrows.zip
@@ -23,8 +23,6 @@ categories:
   - accessibility/two-handed
   - programming-language/go
 desc: |
-  A little multiplayer platformer fighter about shooting your friends with arrows for fun.
-
   ## Credits
 
   * Level design and the primary inspiration: [TowerFall](https://en.wikipedia.org/wiki/TowerFall)
