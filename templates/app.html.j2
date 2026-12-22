@@ -2,13 +2,16 @@
 {% block title %}
   {{ app.name }} by {{ app.author.name }}
 {% endblock %}
+
 {% block headers %}
-  <meta
-    name="og:description"
-    content="{{ app.name }} by {{ app.author.name }}{% if app.author.github_username %} (@{{ app.author.github_username }}){% endif %}"
-  />
-  <meta name="og:image" content="{{ app.splash }}" />
+  <meta name="og:title" content="{{ app.name }} by {{ app.author.name }}" />
+  <meta name="og:description" content="{{ app.short }}" />
+  <meta name="og:image" content="https://catalog.fireflyzero.com{{ app.splash }}" />
+  <meta name="og:type" content="article" />
+  <meta name="article:published_time" content="{{ app.added }}T12:00:00Z" />
+  <meta name="article:author:username" content="https://catalog.fireflyzero.com/@{{ app.author.id }}" />
 {% endblock %}
+
 {% block body %}
   <div class="row justify-content-center mb-1 app-page">
     <div class="col col-md-6">

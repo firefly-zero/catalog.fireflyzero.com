@@ -123,7 +123,7 @@ class App(BaseModel):
     def splash(self) -> str | None:
         path = Path(__file__).parent / 'splash' / f'{self.id}.png'
         if path.exists():
-            return f'./splash/{self.id}.png'
+            return f'/splash/{self.id}.png'
         return None
 
     def authored_by(self, id: str) -> bool:

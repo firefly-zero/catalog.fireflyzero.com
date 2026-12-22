@@ -24,5 +24,12 @@ tasks:
       - cp -r splash public/
       - python3 generate.py
 
+  serve:
+    aliases:
+      - run
+    cmds:
+      - task: build
+      - python3 -m http.server -d ./public/
+
   default:
     - task: build
