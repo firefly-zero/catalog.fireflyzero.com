@@ -2,6 +2,23 @@
 {% block title %}
   {{ author.name }}
 {% endblock %}
+
+{% block headers %}
+  <meta name="og:title" content="{{ author.name }}" />
+  <meta name="og:type" content="profile" />
+  <meta name="og:url" content="https://catalog.fireflyzero.com/@{{ author.id }}" />
+  <meta name="profile:username" content="{{ author.id }}" />
+  {% if ' ' not in author.name %}
+    <meta name="profile:first_name" content="{{ author.id }}" />
+  {% endif %}
+  {% if author.pronouns == 'he/him' %}
+    <meta name="profile:gender" content="male" />
+  {% endif %}
+  {% if author.pronouns == 'she/her' %}
+    <meta name="profile:gender" content="female" />
+  {% endif %}
+{% endblock %}
+
 {% block body %}
 <div class="row justify-content-center mb-1">
   <div class="col col-md-8">
