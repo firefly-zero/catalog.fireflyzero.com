@@ -28,8 +28,14 @@
       {{ author.name }}
     </h1>
 
-    <p class="lead">[{{ author.pronouns }}]</p>
-    <p>{{ author.short }}</p>
+    <div>
+      <i class="fa-solid fa-fw fa-comment" title="pronouns"></i>
+      <b>{{ author.pronouns }}</b>
+    </div>
+    <div>
+      <i class="fa-solid fa-fw fa-circle-info" title="short description"></i>
+      <b>{{ author.short }}</b>
+    </div>
     {% if author.about %}
       {% markdown %}
         {{ author.about }}
