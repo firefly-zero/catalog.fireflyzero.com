@@ -9,6 +9,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader
 from jinja_markdown2 import MarkdownExtension  # type: ignore[import-untyped]
 from pydantic import BaseModel, ConfigDict, Field
+from htmlmin import minify  # type:ignore[import-untyped]
 
 
 ICONS = {
@@ -234,7 +235,7 @@ def main() -> None:
     # render list of apps and some other pages
     for slug in ('index', '404', 'random'):
         template = env.get_template(f'{slug}.html.j2')
-        content = template.render(apps=apps)
+        content = minify(template.render(apps=apps))
         (out_dir / f'{slug}.html').write_text(content)
 
     short_apps = [a.short_dump() for a in apps]
@@ -244,28 +245,28 @@ def main() -> None:
     template = env.get_template('app.html.j2')
     for app in apps:
         app_cats = [categories.get(slug) for slug in app.categories]
-        content = template.render(
+        content = minify(template.render(
             app=app,
             get_icon=get_icon,
             categories=app_cats,
-        )
+        ))
         (out_dir / f'{app.id}.html').write_text(content)
         (out_dir / f'{app.id}.json').write_text(app.model_dump_json())
 
     # render list of authors
     template = env.get_template('authors.html.j2')
-    content = template.render(authors=authors, get_icon=get_icon)
+    content = minify(template.render(authors=authors, get_icon=get_icon))
     (out_dir / 'authors.html').write_text(content)
 
     # render page for each author
     template = env.get_template('author.html.j2')
     for author in authors:
         author_apps = [app for app in apps if app.authored_by(author.id)]
-        content = template.render(
+        content = minify(template.render(
             author=author,
             apps=author_apps,
             get_icon=get_icon,
-        )
+        ))
         (out_dir / f'@{author.id}.html').write_text(content)
 
         author_dict = author.model_dump()
