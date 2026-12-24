@@ -28,10 +28,12 @@
       {{ author.name }}
     </h1>
 
-    <div>
-      <i class="fa-solid fa-fw fa-comment" title="pronouns"></i>
-      <b>{{ author.pronouns }}</b>
-    </div>
+    {% if author.pronouns %}
+      <div>
+        <i class="fa-solid fa-fw fa-comment" title="pronouns"></i>
+        <b>{{ author.pronouns }}</b>
+      </div>
+    {% endif %}
     <div>
       <i class="fa-solid fa-fw fa-circle-info" title="short description"></i>
       <b>{{ author.short }}</b>
